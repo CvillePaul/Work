@@ -14,6 +14,8 @@
 *.json
 *.jpg
 *.png
+*.dmg
+*.latex
 .~lock.*#
 .DS_Store
 Gemini PIT editor/Gemini_QEB.speckle_iq70.xml
